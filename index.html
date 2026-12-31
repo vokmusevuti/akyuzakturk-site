@@ -207,6 +207,10 @@ body:has(input:focus,textarea:focus) .hizli{display:none}}
 #hizmet .dugme{display:inline-block;margin-top:38px;padding:12px 30px;border:1px solid var(--g);transition:background-color .3s,color .3s}#hizmet .dugme:hover{background:var(--g);color:var(--d)}
 .simgeler{display:flex;gap:12px;margin-top:6px}.simgeler .linkedin{margin:0}
 .simgeler svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linejoin:round}
+@media(min-width:701px){.areas{columns:auto;display:grid;grid-auto-flow:column;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(8,auto);column-gap:40px}
+.areas li,.areas li a{height:100%}.areas .acilir a{gap:8px}}
+@media(min-width:1001px){.areas li{font-size:.94rem}}
+@media(min-width:701px) and (max-width:1000px){.areas{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(12,auto)}}
 .metin{max-width:820px;line-height:1.85}
 .metin p{margin:0 0 1.5em}.metin p:last-child{margin-bottom:0}
 .metin p:first-child{font-size:1.15rem;line-height:1.75}
